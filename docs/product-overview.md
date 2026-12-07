@@ -29,34 +29,11 @@ I want one platform that brings all my financial information together, automatic
 - **Financial analytics:** Understand monthly spending, income, cash flow, savings, investment contributions, and interest earned.
 - **Investment overview:** Track investment account balances and manually entered investment information.
 
-## 4. MVP Scope
 
-The first version will focus on eliminating manual financial tracking.
-
-Users will be able to:
-- Create and manage multiple financial accounts.
-- Upload supported PDF statements and/or CSV/Excel transaction files.
-- Extract and normalize transaction data.
-- Review and correct extracted transactions before saving.
-- Detect duplicate imports and transactions.
-- Enter tax account balances and investment information manually.
-- View consolidated transactions, monthly financial summaries, and basic net worth.
-
-**Data entry will initially use document uploads and manual input. Direct bank account connections are not required.**
-
-## 5. Future Development
-
-Future versions may introduce:
-- Automatic bank and brokerage integrations (depending on user preferences).
-- More advanced investment performance and portfolio analysis.
-- Spending insights, forecasting, and anomaly detection.
-- Personalized financial recommendations.
-- Natural-language financial queries.
-
-## 6. Technology Direction
+## 4. Tech Stack
 
 Python, Streamlit, FastAPI, PostgreSQL, SQLAlchemy, Pandas, Plotly, and Pytest.
 
-## 7. Product Goal
+## 5. Product Goal
 
 Make personal financial management less manual, more transparent, and more actionable by giving individuals one reliable view of their entire financial life.
